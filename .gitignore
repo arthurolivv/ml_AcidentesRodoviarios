@@ -1,0 +1,45 @@
+# Ambientes virtuais
+venv/
+.venv/
+env/
+ENV/
+
+# Cache e arquivos compilados do Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Datasets e arquivos de dados pesados
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.json
+*.zip
+*.tar.gz
+*.rar
+data/
+datasets/
+dados/
+
+# Modelos treinados
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# Configurações de IDE e Sistema
+.vscode/
+.idea/
+.DS_Store
+
+# Bancos de dados e vídeos
+*.sqlite
+*.sqlite3
+*.db
+*.mp4
