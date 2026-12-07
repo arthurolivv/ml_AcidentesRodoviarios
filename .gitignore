@@ -14,6 +14,7 @@ __pycache__/
 
 # Datasets e arquivos de dados pesados
 *.csv
+*.CSV
 *.xlsx
 *.xls
 *.parquet
